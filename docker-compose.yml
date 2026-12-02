@@ -1,0 +1,12 @@
+# PostgreSQL local (puerto 5433 en el equipo para no chocar con otra instalación en 5432)
+services:
+  bd:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-huella_latam}
+      POSTGRES_USER: ${PGUSER:-postgres}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?defina PGPASSWORD en .env}
+    ports: ["${PGPORT:-5433}:5432"]
+    volumes: ["datos_pg:/var/lib/postgresql/data"]
+volumes:
+  datos_pg:

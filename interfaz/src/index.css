@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-arena text-tinta font-sans antialiased; }
+.cifra { font-variant-numeric: tabular-nums; }
+.tarjeta { @apply bg-white border border-borde rounded-2xl; }
+.boton { @apply px-3 py-1.5 rounded-xl text-sm font-semibold border border-borde bg-white hover:bg-arena focus:outline-none focus:ring-2 focus:ring-cumple/40 disabled:opacity-50; }
+.boton-fuerte { @apply bg-noche text-white border-noche hover:bg-noche/90; }
+.etiqueta { @apply px-2.5 py-1 rounded-lg text-xs font-semibold border border-borde bg-white cursor-pointer select-none; }
+.etiqueta[aria-pressed="true"] { @apply bg-cumple text-white border-cumple; }
+th { @apply text-left text-[11px] font-bold text-gris uppercase tracking-wider py-2 px-3 border-b border-borde; }
+td { @apply py-2 px-3 border-b border-borde/60 text-sm; }

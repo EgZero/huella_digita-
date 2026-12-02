@@ -1,0 +1,557 @@
+[
+ {
+  "name": {
+   "common": "Argentina",
+   "official": "Argentine Republic",
+   "native": {
+    "grn": {
+     "official": "Argentine Republic",
+     "common": "Argentina"
+    },
+    "spa": {
+     "official": "República Argentina",
+     "common": "Argentina"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República Argentina",
+    "common": "Argentina"
+   }
+  },
+  "cca2": "AR",
+  "cca3": "ARG",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Buenos Aires"
+  ],
+  "area": 2780400,
+  "landlocked": false,
+  "latlng": [
+   -34,
+   -64
+  ]
+ },
+ {
+  "name": {
+   "common": "Bolivia",
+   "official": "Plurinational State of Bolivia",
+   "native": {
+    "aym": {
+     "official": "Wuliwya Suyu",
+     "common": "Wuliwya"
+    },
+    "grn": {
+     "official": "Tetã Volívia",
+     "common": "Volívia"
+    },
+    "que": {
+     "official": "Buliwya Mamallaqta",
+     "common": "Buliwya"
+    },
+    "spa": {
+     "official": "Estado Plurinacional de Bolivia",
+     "common": "Bolivia"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "Estado Plurinacional de Bolivia",
+    "common": "Bolivia"
+   }
+  },
+  "cca2": "BO",
+  "cca3": "BOL",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Sucre"
+  ],
+  "area": 1098581,
+  "landlocked": true,
+  "latlng": [
+   -17,
+   -65
+  ]
+ },
+ {
+  "name": {
+   "common": "Brazil",
+   "official": "Federative Republic of Brazil",
+   "native": {
+    "por": {
+     "official": "República Federativa do Brasil",
+     "common": "Brasil"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República Federativa del Brasil",
+    "common": "Brasil"
+   }
+  },
+  "cca2": "BR",
+  "cca3": "BRA",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Brasília"
+  ],
+  "area": 8515767,
+  "landlocked": false,
+  "latlng": [
+   -10,
+   -55
+  ]
+ },
+ {
+  "name": {
+   "common": "Chile",
+   "official": "Republic of Chile",
+   "native": {
+    "spa": {
+     "official": "República de Chile",
+     "common": "Chile"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Chile",
+    "common": "Chile"
+   }
+  },
+  "cca2": "CL",
+  "cca3": "CHL",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Santiago"
+  ],
+  "area": 756102,
+  "landlocked": false,
+  "latlng": [
+   -30,
+   -71
+  ]
+ },
+ {
+  "name": {
+   "common": "Colombia",
+   "official": "Republic of Colombia",
+   "native": {
+    "spa": {
+     "official": "República de Colombia",
+     "common": "Colombia"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Colombia",
+    "common": "Colombia"
+   }
+  },
+  "cca2": "CO",
+  "cca3": "COL",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Bogotá"
+  ],
+  "area": 1141748,
+  "landlocked": false,
+  "latlng": [
+   4,
+   -72
+  ]
+ },
+ {
+  "name": {
+   "common": "Costa Rica",
+   "official": "Republic of Costa Rica",
+   "native": {
+    "spa": {
+     "official": "República de Costa Rica",
+     "common": "Costa Rica"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Costa Rica",
+    "common": "Costa Rica"
+   }
+  },
+  "cca2": "CR",
+  "cca3": "CRI",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "San José"
+  ],
+  "area": 51100,
+  "landlocked": false,
+  "latlng": [
+   10,
+   -84
+  ]
+ },
+ {
+  "name": {
+   "common": "Ecuador",
+   "official": "Republic of Ecuador",
+   "native": {
+    "spa": {
+     "official": "República del Ecuador",
+     "common": "Ecuador"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República del Ecuador",
+    "common": "Ecuador"
+   }
+  },
+  "cca2": "EC",
+  "cca3": "ECU",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Quito"
+  ],
+  "area": 276841,
+  "landlocked": false,
+  "latlng": [
+   -2,
+   -77.5
+  ]
+ },
+ {
+  "name": {
+   "common": "Guatemala",
+   "official": "Republic of Guatemala",
+   "native": {
+    "spa": {
+     "official": "República de Guatemala",
+     "common": "Guatemala"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Guatemala",
+    "common": "Guatemala"
+   }
+  },
+  "cca2": "GT",
+  "cca3": "GTM",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Guatemala City"
+  ],
+  "area": 108889,
+  "landlocked": false,
+  "latlng": [
+   15.5,
+   -90.25
+  ]
+ },
+ {
+  "name": {
+   "common": "Honduras",
+   "official": "Republic of Honduras",
+   "native": {
+    "spa": {
+     "official": "República de Honduras",
+     "common": "Honduras"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Honduras",
+    "common": "Honduras"
+   }
+  },
+  "cca2": "HN",
+  "cca3": "HND",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Tegucigalpa"
+  ],
+  "area": 112492,
+  "landlocked": false,
+  "latlng": [
+   15,
+   -86.5
+  ]
+ },
+ {
+  "name": {
+   "common": "Mexico",
+   "official": "United Mexican States",
+   "native": {
+    "spa": {
+     "official": "Estados Unidos Mexicanos",
+     "common": "México"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "Estados Unidos Mexicanos",
+    "common": "México"
+   }
+  },
+  "cca2": "MX",
+  "cca3": "MEX",
+  "region": "Americas",
+  "subregion": "North America",
+  "capital": [
+   "Mexico City"
+  ],
+  "area": 1964375,
+  "landlocked": false,
+  "latlng": [
+   23,
+   -102
+  ]
+ },
+ {
+  "name": {
+   "common": "Nicaragua",
+   "official": "Republic of Nicaragua",
+   "native": {
+    "spa": {
+     "official": "República de Nicaragua",
+     "common": "Nicaragua"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Nicaragua",
+    "common": "Nicaragua"
+   }
+  },
+  "cca2": "NI",
+  "cca3": "NIC",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Managua"
+  ],
+  "area": 130373,
+  "landlocked": false,
+  "latlng": [
+   13,
+   -85
+  ]
+ },
+ {
+  "name": {
+   "common": "Panama",
+   "official": "Republic of Panama",
+   "native": {
+    "spa": {
+     "official": "República de Panamá",
+     "common": "Panamá"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Panamá",
+    "common": "Panamá"
+   }
+  },
+  "cca2": "PA",
+  "cca3": "PAN",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "Panama City"
+  ],
+  "area": 75417,
+  "landlocked": false,
+  "latlng": [
+   9,
+   -80
+  ]
+ },
+ {
+  "name": {
+   "common": "Peru",
+   "official": "Republic of Peru",
+   "native": {
+    "aym": {
+     "official": "Piruw Suyu",
+     "common": "Piruw"
+    },
+    "que": {
+     "official": "Piruw Ripuwlika",
+     "common": "Piruw"
+    },
+    "spa": {
+     "official": "República del Perú",
+     "common": "Perú"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Perú",
+    "common": "Perú"
+   }
+  },
+  "cca2": "PE",
+  "cca3": "PER",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Lima"
+  ],
+  "area": 1285216,
+  "landlocked": false,
+  "latlng": [
+   -10,
+   -76
+  ]
+ },
+ {
+  "name": {
+   "common": "Paraguay",
+   "official": "Republic of Paraguay",
+   "native": {
+    "grn": {
+     "official": "Tetã Paraguái",
+     "common": "Paraguái"
+    },
+    "spa": {
+     "official": "República de Paraguay",
+     "common": "Paraguay"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de Paraguay",
+    "common": "Paraguay"
+   }
+  },
+  "cca2": "PY",
+  "cca3": "PRY",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Asunción"
+  ],
+  "area": 406752,
+  "landlocked": true,
+  "latlng": [
+   -23,
+   -58
+  ]
+ },
+ {
+  "name": {
+   "common": "El Salvador",
+   "official": "Republic of El Salvador",
+   "native": {
+    "spa": {
+     "official": "República de El Salvador",
+     "common": "El Salvador"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República de El Salvador",
+    "common": "El Salvador"
+   }
+  },
+  "cca2": "SV",
+  "cca3": "SLV",
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": [
+   "San Salvador"
+  ],
+  "area": 21041,
+  "landlocked": false,
+  "latlng": [
+   13.83333333,
+   -88.91666666
+  ]
+ },
+ {
+  "name": {
+   "common": "Uruguay",
+   "official": "Oriental Republic of Uruguay",
+   "native": {
+    "spa": {
+     "official": "República Oriental del Uruguay",
+     "common": "Uruguay"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República Oriental del Uruguay",
+    "common": "Uruguay"
+   }
+  },
+  "cca2": "UY",
+  "cca3": "URY",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Montevideo"
+  ],
+  "area": 181034,
+  "landlocked": false,
+  "latlng": [
+   -33,
+   -56
+  ]
+ },
+ {
+  "name": {
+   "common": "Venezuela",
+   "official": "Bolivarian Republic of Venezuela",
+   "native": {
+    "spa": {
+     "official": "República Bolivariana de Venezuela",
+     "common": "Venezuela"
+    }
+   }
+  },
+  "translations": {
+   "spa": {
+    "official": "República Bolivariana de Venezuela",
+    "common": "Venezuela"
+   }
+  },
+  "cca2": "VE",
+  "cca3": "VEN",
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": [
+   "Caracas"
+  ],
+  "area": 916445,
+  "landlocked": false,
+  "latlng": [
+   8,
+   -66
+  ]
+ }
+]

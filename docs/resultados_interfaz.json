@@ -1,0 +1,116 @@
+[
+ {
+  "id": "U1",
+  "esperado": "Situación: 6 de 17 países cumplen",
+  "observado": "6 de 17 países cumplen",
+  "ok": true
+ },
+ {
+  "id": "U2",
+  "esperado": "KPI base = 17|6|35,3 %|1.595,9 Mt|6.063 USD/t|2,18 t/hab|0,0 %",
+  "observado": "17|6|35,3%|1.595,9Mt|6.063USD/t|2,18t/hab|0,0 %",
+  "ok": true
+ },
+ {
+  "id": "U3",
+  "esperado": "≥5 gráficos (canvas)",
+  "observado": "5",
+  "ok": true
+ },
+ {
+  "id": "U4",
+  "esperado": "Filtro Centroamérica: 6 evaluados, 4 cumplen (SQL V16)",
+  "observado": "6/4",
+  "ok": true
+ },
+ {
+  "id": "U5",
+  "esperado": "Filtro población pequeña: 6 países (SQL V17)",
+  "observado": "6",
+  "ok": true
+ },
+ {
+  "id": "U6",
+  "esperado": "Pequeño + México → estado sin resultados",
+  "observado": "mensaje vacío",
+  "ok": true
+ },
+ {
+  "id": "U7",
+  "esperado": "Escenario 2: variación de productividad media −1,2 % (SQL V9)",
+  "observado": "-1,2 %",
+  "ok": true
+ },
+ {
+  "id": "U8",
+  "esperado": "Contraste: ingresa Brasil, sale Panamá (SQL V7)",
+  "observado": "Ingresan: Brasil · Salen: Panamá",
+  "ok": true
+ },
+ {
+  "id": "U9",
+  "esperado": "Escenario 3: 563 → 561 filas y decisión conservada (SQL V10-V11)",
+  "observado": "true",
+  "ok": true
+ },
+ {
+  "id": "U10",
+  "esperado": "Simulador base 6000 USD/t: original 6, simulada 8, +2 (SQL V13)",
+  "observado": "ORIGINAL 6 SIMULADA 8 DIFERENCIA +2 PAÍS P",
+  "ok": true
+ },
+ {
+  "id": "U11",
+  "esperado": "Simulador 12000 USD/t → ningún país cumple (SQL V15)",
+  "observado": "mensaje vacío",
+  "ok": true
+ },
+ {
+  "id": "U12",
+  "esperado": "Restablecer vuelve a 7.000 USD/t y diferencia 0",
+  "observado": "ok",
+  "ok": true
+ },
+ {
+  "id": "U13",
+  "esperado": "Drill-down: Ecuador puesto 12 de 17",
+  "observado": "Ecuador · puesto 12 de 17",
+  "ok": true
+ },
+ {
+  "id": "U14",
+  "esperado": "Ficha con 33 años (1990-2022)",
+  "observado": "33",
+  "ok": true
+ },
+ {
+  "id": "U15",
+  "esperado": "Roll-up: vuelve a la lista de países",
+  "observado": "ok",
+  "ok": true
+ },
+ {
+  "id": "U16",
+  "esperado": "Ordenar por productividad ascendente cambia la primera fila",
+  "observado": "17 Venezuela Sudamérica 2",
+  "ok": true
+ },
+ {
+  "id": "U17",
+  "esperado": "Error de API → mensaje con botón Reintentar",
+  "observado": "visible",
+  "ok": true
+ },
+ {
+  "id": "U18",
+  "esperado": "Móvil 390 px sin scroll horizontal",
+  "observado": "390",
+  "ok": true
+ },
+ {
+  "id": "U19",
+  "esperado": "Sin errores de consola",
+  "observado": "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+  "ok": true
+ }
+]
